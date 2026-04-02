@@ -1,0 +1,16 @@
+pandas
+google-genai
+tqdm
+transformers
+torch
+accelerate
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+bert-score
+evaluate
+rouge-score
+nltk
+matplotlib
